@@ -49,3 +49,10 @@ agent-workspace/recordings/
 browser-harness/.DS_Store
 browser-harness/agent-workspace/
 scientific-agent-skills/
+
+# Logs directory
+logs/
+
+# Agent workspace artifacts
+.agentic/
+merge-to-main-workspace/
